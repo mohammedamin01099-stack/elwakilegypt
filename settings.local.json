@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "PowerShell(claude plugin install hostinger@claude-plugins-official)",
+      "PowerShell(claude plugin marketplace update claude-plugins-official)",
+      "PowerShell(claude plugin list --all)",
+      "PowerShell(if \\(Test-Path \"social.html\"\\) { Write-Output \"exists, bytes:\"; \\(Get-Item \"social.html\"\\).Length; Get-Content \"social.html\" -Head 10 } else { Write-Output \"missing\" })"
+    ]
+  }
+}
